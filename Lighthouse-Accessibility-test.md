@@ -36,5 +36,25 @@ https://www.dechocotoko.com/
 
     Er is een een een H element overgeslagen, dus H1, H2 en H4, maar een H3 is overgeslagen. Dus voeg een H element toe.
 
+# Handmatige test
+
+* Keyboard
+
+Wanneer je gaat tabben op de website dan gebeurt er wel wat, maar meer offscreen, want je kan niet zien welke dingen hij selecteert en soms na een tijdje tabben dan verandert de pagina.
+
+* Screen reader
+
+De screen reader test die leest de tekst voor
+
+* Interactive elements en headings and landmark
+
+
+Bij Interactieve elementen zoals links en knoppen verandert het zwarte pijltje in een wit handje als je op de hoverstaat bent.
+
+In het menu verandert de tekst naar roze als je erop hovert. En bij sommige knoppen verandert er niet zo veel, waardoor je dus niet goed weet of het een knop is.
+
+
+
+
 
 
