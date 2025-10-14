@@ -73,7 +73,7 @@ De Koppen zijn duidelijk te zien en H1, maar ze hebben in de footer ook H1 staan
 <img width="692" height="310" alt="Scherm­afbeelding 2025-10-14 om 22 07 11" src="https://github.com/user-attachments/assets/06375839-0871-47d2-bb4c-806c3292a689" />
 <img width="351" height="263" alt="Scherm­afbeelding 2025-10-14 om 22 07 00" src="https://github.com/user-attachments/assets/bc04a3c0-bc98-4375-8c6e-a8f414a423e2" />
 
-Qia Oriëntatiepunten gebruiken ze geen main, wel een header en footer en nav.
+Qua Oriëntatiepunten gebruiken ze geen main, wel een header en footer en nav.
 
 
 
