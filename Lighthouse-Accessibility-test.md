@@ -2,7 +2,7 @@
 
 https://www.dechocotoko.com/
 
-De score van de Accessibility test op de website van de Chocotoko is 74%.
+De score van de Accessibility test op de website van de Chocotoko is 72%.
 
 <img width="974" height="265" alt="Scherm­afbeelding 2025-10-14 om 13 01 28" src="https://github.com/user-attachments/assets/adb9549d-8e87-4c70-9c78-e6280fb0dd8b" />
 
