@@ -49,7 +49,7 @@ De score van de Accessibility test op de website van de Chocotoko is 72%.
 
 Wanneer je gaat tabben op de website dan gebeurt er wel wat, maar meer offscreen, want je kan niet zien welke dingen hij selecteert en soms na een tijdje tabben dan verandert de pagina.
 
-### **2. Screen readere**
+### **2. Screen reader**
 
 Ze maken goede gebruik van de alt tekst bij een afbeelding.
 De voice over doet het goed op de website.
